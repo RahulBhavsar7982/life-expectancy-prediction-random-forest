@@ -1,6 +1,6 @@
 # Life Expectancy Prediction with Random Forest (WHO Data)
 
-Predicting a country's **life expectancy** from health, economic and social indicators, using a complete scikit-learn **Pipeline** (imputation, encoding and a Random Forest regressor) on the WHO Life Expectancy dataset.
+Predicting a country's life expectancy from health, economic and social indicators, using a complete scikit-learn **Pipeline** (imputation, encoding and a Random Forest regressor) on the WHO Life Expectancy dataset.
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange)
